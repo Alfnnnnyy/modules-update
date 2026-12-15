@@ -1,11 +1,10 @@
-## Zless v2.6.5 (v325)
+## Zless v2.6.6 (v333)
 
 ### Changelog
-- 77b628b build(webui): Vite build output
-- be90275 feat(workprofile): add sterile profile blueprint sync & one-click sterilization - v2.6.5 (325)
-- cdf634f fix(orientation): prevent overlay/null mCurrentFocus unlock & sync fixed landscape drift - v2.6.4 (324)
+- 759542c release: v2.6.6 (333) — ACE hardening, API stealth UI, Luhn/physical spoofer fixes, standalone drmid_spoof auto-disable
+- 0148584 [beta] v2.6.6-beta6 (332): auto-disable built-in DRM ID when standalone drmid_spoof is active
 
 ### SHA-256
 ```
-bb47bc6ba265e1ef99ae4ae8cd7b08d2ab593ab9f120fda32ec8814050daf903  Zless V2.6.5.zip
+2f2df5fb381621c2d7e74db4d21dfeb93a16f4dfe04a29c9d3aab6fd840d1e6c  Zless V2.6.6.zip
 ```
