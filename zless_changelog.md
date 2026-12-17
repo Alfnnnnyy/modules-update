@@ -1,10 +1,9 @@
-## Zless v2.6.7 (v335)
+## Zless v2.7.0 (v337)
 
 ### Changelog
-- d7553c7 release: v2.6.7 (335) - resetprop -n stealth fix, Tricky Store system= patch, clean install logs and README layout
-- c56699a [beta] v2.6.7-beta1 (334): replace resetprop --stealth/--seal with -n, support Tricky Store system= patch
+- 9902ee3 release: v2.7.0 (337) - header fix, work frozen toggle fix, practical guide and stable release
 
 ### SHA-256
 ```
-123a0121f4e9c2639765a2a5177ad15762777dcf369c238ee22f6010c12ad45e  Zless V2.6.7.zip
+77d48235c2992550680a4c1f0ceb3a5499d667db8537e0a9b9a3452d41eb9344  Zless V2.7.0.zip
 ```
