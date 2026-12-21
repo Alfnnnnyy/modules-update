@@ -1,10 +1,10 @@
-## Zless v2.7.1 (v338)
+## Zless v2.7.2 (v339)
 
 ### Changelog
+- 4304b73 release: v2.7.2 (339) - auto-heal config.prop, preserve multiline lists, extract banner.png
 - 176610b release: v2.7.1 (338) - cleaner target profile switcher (all/main/work)
-- 9902ee3 release: v2.7.0 (337) - header fix, work frozen toggle fix, practical guide and stable release
 
 ### SHA-256
 ```
-d43ed290277b02440e754babc57b15d3961167595346bb983d7292fd1290da78  Zless V2.7.1.zip
+31bb881440ba7e008741afcd73580365dd73786b9c740b77a6da8c6691328479  Zless V2.7.2.zip
 ```
