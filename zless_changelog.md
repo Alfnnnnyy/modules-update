@@ -1,10 +1,10 @@
-## Zless v2.7.2 (v339)
+## Zless v2.7.3 (v340)
 
 ### Changelog
+- 798bc26 release: v2.7.3 (340) - fix Android 16 MediaStore scan and haptics for screenshot/record bypass
 - 4304b73 release: v2.7.2 (339) - auto-heal config.prop, preserve multiline lists, extract banner.png
-- 176610b release: v2.7.1 (338) - cleaner target profile switcher (all/main/work)
 
 ### SHA-256
 ```
-31bb881440ba7e008741afcd73580365dd73786b9c740b77a6da8c6691328479  Zless V2.7.2.zip
+e207555ee96b352d38555e1955608b2979dfb7ac819ecd697a1a590b6f111008  Zless V2.7.3.zip
 ```
