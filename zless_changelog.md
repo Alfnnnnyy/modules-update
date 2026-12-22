@@ -1,10 +1,10 @@
-## Zless v2.7.3 (v340)
+## Zless v2.7.4 (v341)
 
 ### Changelog
+- 1b56237 release: v2.7.4 (341) - native SUSFS kernel syscall, immutable silicon/UFS hardware ID, HOS3 spoofer fix
 - 798bc26 release: v2.7.3 (340) - fix Android 16 MediaStore scan and haptics for screenshot/record bypass
-- 4304b73 release: v2.7.2 (339) - auto-heal config.prop, preserve multiline lists, extract banner.png
 
 ### SHA-256
 ```
-e207555ee96b352d38555e1955608b2979dfb7ac819ecd697a1a590b6f111008  Zless V2.7.3.zip
+c35403b2f683fb0ff5b1b4098f865dda2fd96cc20741ad910e7f95d095aa1f8d  Zless V2.7.4.zip
 ```
