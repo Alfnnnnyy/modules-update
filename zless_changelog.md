@@ -1,10 +1,10 @@
-## Zless v2.7.5 (v342)
+## Zless v2.7.6 (v343)
 
 ### Changelog
+- b5e6d07 release: v2.7.6 (343) - official spoofer /data/local/tmp touch and tampered files list in modal
 - 308ed49 release: v2.7.5 (342) - spoofer off stock guard, tampered modal UI, async execute session lookup
-- 1b56237 release: v2.7.4 (341) - native SUSFS kernel syscall, immutable silicon/UFS hardware ID, HOS3 spoofer fix
 
 ### SHA-256
 ```
-bce7c434992b71d4571e5087760f11abf43b44097f09c4c98c71a5292d39c760  Zless V2.7.5.zip
+c372fea3e2f8c0707a349b8be5284dd44fca0d60bdc85b97b4ba321749e8e590  Zless V2.7.6.zip
 ```
