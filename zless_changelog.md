@@ -1,10 +1,10 @@
-## Zless v2.7.6 (v343)
+## Zless v2.7.7 (v347)
 
 ### Changelog
-- b5e6d07 release: v2.7.6 (343) - official spoofer /data/local/tmp touch and tampered files list in modal
-- 308ed49 release: v2.7.5 (342) - spoofer off stock guard, tampered modal UI, async execute session lookup
+- 2ce2030 release: v2.7.7 (347) - LichProtect online licensing, sealed RAM asset vault, BLA 3.0 hardening
+- 69de650 feat: [beta] v2.7.7-beta3 (346) - enforce offline grace bound, gate boot/susfs/screenshot, bind moddir, vault monitor cleanup, WPZ fix
 
 ### SHA-256
 ```
-c372fea3e2f8c0707a349b8be5284dd44fca0d60bdc85b97b4ba321749e8e590  Zless V2.7.6.zip
+b6b14cc197d65953ff628a4439ff8a89d89960c560c500e70377404abb5a2cd9  Zless V2.7.7.zip
 ```
